@@ -5,11 +5,11 @@
   "mode": "committed",
   "source": {
     "repository": "https://github.com/hspencer/pictos-net",
-    "commit": "3945e2a45dc3e9cd93f23038a968b7d3cd55ec77",
+    "commit": "37159c7be13255080f9aa154ac2197a4c5af33c2",
     "path": "schemas/pictos-nlu-schema",
     "dirty": false
   },
-  "contentHash": "deaa72f34fffa8efd2fe1e3c5a06197b9cc17def20f124118d79844bfa731708",
+  "contentHash": "9683ab1aa82396b497b2d383872440abaa1546977f952bf9128ea9aa66d6db43",
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -31,14 +31,14 @@
     },
     {
       "path": "LICENSE",
-      "sha256": "bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c",
-      "size": 20132,
+      "sha256": "5eebefd3682e32d661f307a28539b304e5e52fb1eb33ba214e61d7a57663e4f0",
+      "size": 18659,
       "executable": false
     },
     {
       "path": "README.md",
-      "sha256": "6c9dc253753f3ace62f531534630890ef44b4d473d8cd587e8f09c64f2cec0f3",
-      "size": 8831,
+      "sha256": "744506c0ba66fb26a35ddeb0ed0454f991db527a3c274827e128cc617d5282b9",
+      "size": 10292,
       "executable": false
     },
     {
@@ -55,8 +55,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "da65f737707101147ccf87819433514f8febdcddbf7dc6eb493cfcc59c332f80",
-      "size": 822,
+      "sha256": "cd91cf9489e9f75bdc6e08182f383134e3068737cd55483f85114b2cd007d538",
+      "size": 819,
       "executable": false
     },
     {
